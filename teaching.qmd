@@ -14,11 +14,11 @@ My teaching philosophy centers on making complex psychological and statistical c
 **Pedagogical Highlights:**
 
 *   **Real-World Application Project:** As a capstone, students select a psychological concept and apply it to a real-world scenario (e.g., a social media trend, historical event, news story, or personal experience). They then synthesize empirical research articles to explain the phenomenon, bridging the gap between scientific literature and everyday observation.
-*   **Interactive Sensation & Perception:** I embed real-time demonstrations into lectures to illustrate how our brains construct reality, including audio-visual illusions like the McGurk effect, the Yanny vs. Laurel auditory recordings, the dress color illusion, and examples of pareidolia.
-*   **Anchoring Conditioning:** To teach the nuances of classical and operant conditioning, I anchor the lesson in a highly relatable scenario: the temperature fluctuations of a residential cold shower. 
-*   **Applied Biological Psychology:** I integrate structural brain anatomy with discussions on neuroimaging trade-offs and historic neurological case studies (such as Patient H.M.) to ground neuroscience in human stories.
+*   **Seeing Faces Everywhere:** I anchor the sensation and perception unit in pareidolia, the tendency to see faces in clouds, outlets and everyday objects. Starting from an experience every student has had makes it easier to show that perception is something the brain builds rather than simply receives.
+*   **Aligned Assessments:** I wrote the quizzes, study guide and final exam from the same set of learning goals for each lecture. Students always know what they are expected to understand, and every assessment checks the ideas we actually worked through in class.
+*   **Student Work:** Selected capstone presentations, shared with the students' permission, show what the Real-World Application Project looks like in finished form.
 
-[View Course Syllabus & Reading List (PDF)](foundations-syllabus.pdf){.btn .btn-primary}
+[View My Course Syllabus & Reading List (PDF)](foundations-syllabus.pdf){.btn .btn-primary}
 
 ---
 
@@ -57,3 +57,11 @@ Advising undergraduate research assistants Sarah Lorenzo and Debora Cohen, who c
 :::
 
 ::::
+
+### Leadership
+
+*   **Student Rep, Fordham Applied Developmental Psychology Executive Council:** Advocated for the 2023 ADP doctoral cohort and enabled active communication between students and faculty.
+*   **Mentor, Fordham Psychology Peer Mentoring Program:** Mentored undergraduate students from traditionally underrepresented backgrounds in Psychology (2023–2025).
+*   **Research Ambassador, NYU College of Arts & Sciences:** Conducted workshops on engaging in research and offered feedback on NYU DURF grant applications (2021–2022).
+*   **Mentor, NYU Academic Achievement Program (AAP):** (2019–2022).
+*   **Research Fellow, NYU CSTEP:** Led workshops on reading scientific papers and mentored younger students (2019–2022).

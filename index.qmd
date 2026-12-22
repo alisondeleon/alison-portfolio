@@ -21,6 +21,5 @@ about:
       href: https://linkedin.com/in/alison-de-leon
 ---
 
-I am a 4th year PhD Candidate in Applied Developmental Psychology at Fordham University in the Bronx, NY researching developmental social cognition. My research utilizes mixed-methods approaches to understand how children and adults reason about groups within social hierarchies.
+I am a fourth-year PhD candidate in Applied Developmental Psychology at Fordham University, studying developmental social cognition. Specifically, I study how children and adults make sense of social groups, including who seems to hold status, who seems competent, and whose knowledge is worth trusting. Across different projects I utilize mixed methods, pairing experimental tasks with open-ended responses alongside rigorous statistical analyses. 
 
-## 

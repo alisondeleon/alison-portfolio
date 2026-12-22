@@ -8,7 +8,7 @@ $primary: #4A154B !default;       // Deep Plum
 $secondary: #D4AF37 !default;     // Muted Gold
 $body-bg: #FDFBF7 !default;       // Warm Cream background
 $body-color: #333333 !default;    // Soft Charcoal text
-$link-color: $secondary !default; // Blueberry blue links
+$link-color: $primary !default;  // Blueberry blue links
 
 // 3. Define your typography
 // Body text uses Avenir (with fallbacks if the user's computer doesn't have it)

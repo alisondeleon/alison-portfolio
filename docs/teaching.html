@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.37">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -12,10 +12,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -39,10 +42,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-c44015715e8faa9df336eb2a12022e12.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-938f7dbda898405f6e07acb9344b01ca.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -94,6 +97,10 @@ ul.task-list li input[type="checkbox"] {
   <li class="nav-item">
     <a class="nav-link" href="./research.html"> 
 <span class="menu-text">Research</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./impact.html"> 
+<span class="menu-text">Impact</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link active" href="./teaching.html" aria-current="page"> 
@@ -150,7 +157,10 @@ ul.task-list li input[type="checkbox"] {
   <ul class="collapse">
   <li><a href="#introduction-to-statistics" id="toc-introduction-to-statistics" class="nav-link" data-scroll-target="#introduction-to-statistics">Introduction to Statistics</a></li>
   </ul></li>
-  <li><a href="#mentorship-student-development" id="toc-mentorship-student-development" class="nav-link" data-scroll-target="#mentorship-student-development">Mentorship &amp; Student Development</a></li>
+  <li><a href="#mentorship-student-development" id="toc-mentorship-student-development" class="nav-link" data-scroll-target="#mentorship-student-development">Mentorship &amp; Student Development</a>
+  <ul class="collapse">
+  <li><a href="#leadership" id="toc-leadership" class="nav-link" data-scroll-target="#leadership">Leadership</a></li>
+  </ul></li>
   </ul>
 </nav>
     </div>
@@ -195,11 +205,11 @@ ul.task-list li input[type="checkbox"] {
 <p><strong>Pedagogical Highlights:</strong></p>
 <ul>
 <li><strong>Real-World Application Project:</strong> As a capstone, students select a psychological concept and apply it to a real-world scenario (e.g., a social media trend, historical event, news story, or personal experience). They then synthesize empirical research articles to explain the phenomenon, bridging the gap between scientific literature and everyday observation.</li>
-<li><strong>Interactive Sensation &amp; Perception:</strong> I embed real-time demonstrations into lectures to illustrate how our brains construct reality, including audio-visual illusions like the McGurk effect, the Yanny vs.&nbsp;Laurel auditory recordings, the dress color illusion, and examples of pareidolia.</li>
-<li><strong>Anchoring Conditioning:</strong> To teach the nuances of classical and operant conditioning, I anchor the lesson in a highly relatable scenario: the temperature fluctuations of a residential cold shower.</li>
-<li><strong>Applied Biological Psychology:</strong> I integrate structural brain anatomy with discussions on neuroimaging trade-offs and historic neurological case studies (such as Patient H.M.) to ground neuroscience in human stories.</li>
+<li><strong>Seeing Faces Everywhere:</strong> I anchor the sensation and perception unit in pareidolia, the tendency to see faces in clouds, outlets and everyday objects. Starting from an experience every student has had makes it easier to show that perception is something the brain builds rather than simply receives.</li>
+<li><strong>Aligned Assessments:</strong> I wrote the quizzes, study guide and final exam from the same set of learning goals for each lecture. Students always know what they are expected to understand, and every assessment checks the ideas we actually worked through in class.</li>
+<li><strong>Student Work:</strong> Selected capstone presentations, shared with the students’ permission, show what the Real-World Application Project looks like in finished form.</li>
 </ul>
-<p><a href="foundations-syllabus.pdf" class="btn btn-primary">View Course Syllabus &amp; Reading List (PDF)</a></p>
+<p><a href="foundations-syllabus.pdf" class="btn btn-primary">View My Course Syllabus &amp; Reading List (PDF)</a></p>
 <hr>
 </section>
 <section id="teaching-assistantships" class="level2">
@@ -223,7 +233,7 @@ ul.task-list li input[type="checkbox"] {
 <div class="column" style="width:48%;">
 <section id="honors-thesis-mentorship" class="level3">
 <h3 class="anchored" data-anchor-id="honors-thesis-mentorship">Honors Thesis Mentorship</h3>
-<p>Guided (B.A. Psychology &amp; Communications, 2026) through the development and execution of a quantitative analysis plan in <span class="badge bg-secondary">R</span> for their final honors thesis. Currently co-mentoring Ellie McCain (B.S. Psychology &amp; English, expected 2027) through the data collection and statistical analysis phases of their thesis project.</p>
+<p>Guided Nhi Pham (B.A. Psychology &amp; Communications, 2026) through the development and execution of a quantitative analysis plan in <span class="badge bg-secondary">R</span> for their final honors thesis. Currently co-mentoring Ellie McCain (B.S. Psychology &amp; English, expected 2027) through the data collection and statistical analysis phases of their thesis project.</p>
 </section>
 </div><div class="column" style="width:4%;">
 <!-- This just creates an empty space between the columns -->
@@ -234,8 +244,18 @@ ul.task-list li input[type="checkbox"] {
 </section>
 </div>
 </div>
+<section id="leadership" class="level3">
+<h3 class="anchored" data-anchor-id="leadership">Leadership</h3>
+<ul>
+<li><strong>Student Rep, Fordham Applied Developmental Psychology Executive Council:</strong> Advocated for the 2023 ADP doctoral cohort and enabled active communication between students and faculty.</li>
+<li><strong>Mentor, Fordham Psychology Peer Mentoring Program:</strong> Mentored undergraduate students from traditionally underrepresented backgrounds in Psychology (2023–2025).</li>
+<li><strong>Research Ambassador, NYU College of Arts &amp; Sciences:</strong> Conducted workshops on engaging in research and offered feedback on NYU DURF grant applications (2021–2022).</li>
+<li><strong>Mentor, NYU Academic Achievement Program (AAP):</strong> (2019–2022).</li>
+<li><strong>Research Fellow, NYU CSTEP:</strong> Led workshops on reading scientific papers and mentored younger students (2019–2022).</li>
+</ul>
 
 
+</section>
 </section>
 
 </main> <!-- /main -->

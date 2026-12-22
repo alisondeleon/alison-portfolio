@@ -1,0 +1,57 @@
+---
+title: "Impact"
+toc: false
+---
+
+Much of my work happens outside the lab. I care about getting developmental science into the hands of the families, educators, and organizations who can use it, and about bringing my research skills to the questions they are already asking. These are a few of the projects where I have done that.
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+<div class="card" style="padding: 20px; margin-bottom: 20px; display: flex; flex-direction: row; align-items: center; border: none; box-shadow: 0 4px 8px rgba(0,0,0,0.05); border-left: 5px solid #008080; background-color: #ffffff;">
+<div style="min-width: 80px; text-align: center; padding-right: 20px;">
+<i class="bi bi-translate" style="font-size: 2.5rem; color: #008080;"></i>
+</div>
+<div>
+<h4 style="margin: 0 0 5px 0; font-size: 1.2rem;">¡Hablemos! A Bilingualism Guide for Families</h4>
+<p style="margin: 0 0 5px 0; font-size: 0.85em; color: #666666;"><em>EmbraceRace | Research Intern, 2025–2026</em></p>
+<p style="margin: 0; font-size: 0.9em; line-height: 1.5; white-space: normal;">
+At EmbraceRace, I drafted ¡Hablemos!, an action guide for parents, grandparents, and caregivers raising children between Spanish and English. The guide is part of EmbraceRace's Raising Latino Children toolkit and comes in both English and Spanish editions. It translates developmental research into practical advice on the questions families bring up most often. Why does my child switch languages mid-sentence? How can I support my child's Spanish if I am not fluent myself? What can I do if my child feels ashamed of their Spanish? How do I talk to my child's school about their language needs? I also created Spanish-language infographics and short videos for EmbraceRace's Instagram and TikTok.
+</p>
+<p style="margin: 12px 0 0 0;">
+<a href="https://www.embracerace.org/resources/bilingualism-resource-guide" class="btn btn-primary btn-sm" target="_blank">Read the guide</a>
+<a href="https://www.embracerace.org/resources/bilingualism-hub" class="btn btn-outline-primary btn-sm" target="_blank">Visit the Bilingualism Hub</a>
+</p>
+</div>
+</div>
+
+<div class="card" style="padding: 20px; margin-bottom: 20px; display: flex; flex-direction: row; align-items: center; border: none; box-shadow: 0 4px 8px rgba(0,0,0,0.05); border-left: 5px solid #008080; background-color: #ffffff;">
+<div style="min-width: 80px; text-align: center; padding-right: 20px;">
+<i class="bi bi-bar-chart-line" style="font-size: 2.5rem; color: #008080;"></i>
+</div>
+<div>
+<h4 style="margin: 0 0 5px 0; font-size: 1.2rem;">Reading Growth for Bilingual Learners</h4>
+<p style="margin: 0 0 5px 0; font-size: 0.85em; color: #666666;"><em>Newsela | Impact Research Intern, Summer 2026</em></p>
+<p style="margin: 0; font-size: 0.9em; line-height: 1.5; white-space: normal;">
+At Newsela, an education technology platform used in K–12 classrooms, I designed and led an independent study asking whether the platform supports reading growth for bilingual and multilingual learners. I identified these students through behavioral measures on the platform, which let me answer the question while protecting student privacy. I wrote BigQuery SQL against the company's dbt and Google Cloud data warehouse, then built an R pipeline comparing bilingual learners with matched peers on platform engagement and NWEA MAP reading growth. I synthesized the results in a report for both technical and non-technical audiences, with recommendations for how the platform can better support bilingual and multilingual students. The full report is internal to Newsela.
+</p>
+<p style="margin: 12px 0 0 0;">
+<span class="badge bg-secondary">SQL</span>
+<span class="badge bg-secondary">BigQuery</span>
+<span class="badge bg-secondary">dbt</span>
+<span class="badge bg-secondary">R</span>
+</p>
+</div>
+</div>
+
+<div class="card" style="padding: 20px; margin-bottom: 30px; display: flex; flex-direction: row; align-items: center; border: none; box-shadow: 0 4px 8px rgba(0,0,0,0.05); border-left: 5px solid #008080; background-color: #ffffff;">
+<div style="min-width: 80px; text-align: center; padding-right: 20px;">
+<i class="bi bi-mortarboard" style="font-size: 2.5rem; color: #008080;"></i>
+</div>
+<div>
+<h4 style="margin: 0 0 5px 0; font-size: 1.2rem;">Student Success in Higher Education</h4>
+<p style="margin: 0 0 5px 0; font-size: 0.85em; color: #666666;"><em>John N. Gardner Institute for Excellence in Higher Education | Intern, Spring 2027</em></p>
+<p style="margin: 0; font-size: 0.9em; line-height: 1.5; white-space: normal;">
+This spring, I am joining the Gardner Institute, which partners with colleges and universities to improve student success. I will share more about my project here once it is underway.
+</p>
+</div>
+</div>

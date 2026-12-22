@@ -9,6 +9,8 @@ website:
     left:
       - href: research.qmd
         text: Research
+      - href: impact.qmd
+        text: Impact  
       - href: teaching.qmd
         text: Teaching
       - href: cv.qmd
