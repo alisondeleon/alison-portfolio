@@ -1,36 +1,63 @@
 ---
 title: "Gallery"
 toc: true
+lightbox: true
 ---
 
-A visual diary of research presentations, academic travel, and the behind-the-scenes reality of my #phdiva journey.
+A visual diary of research presentations, academic travel, public work, and the behind-the-scenes reality of my #phdiva journey. Click any photo to see it full size.
 
 ## On the Road: APS Barcelona
 *Association for Psychological Science Annual Meeting | May 2026*
 
-::: {layout="[[1, 1], [1]]"}
-![Taking in the incredible architecture at Park Güell.](images/park_guell.jpg)
+**Talk:** *Monolingual children's status-based evaluations of bilingual speakers* (with my advisor Selin Gülgöz). My first solo talk (*and trip*).
 
-![Mandatory conference fuel: authentic seafood paella.](images/barcelona_food.jpg)
+::: {.photo-grid layout-ncol=2}
+![Presenting my first solo talk.](images/aps_slides.jpg){group="aps"}
 
-![Presenting my first solo talk.](images/aps_slides.jpg)
+![Spending the afternoon with Gaudí at Park Güell.](images/park_guell.jpg){group="aps"}
+
+![Mandatory post-conference fuel!](images/barcelona_food.jpg){group="aps"}
+
+![Taken during my stroll on Passeig de Gràcia](images/barcelona_4.jpg){group="aps"}
 :::
 
 ## On the Road: CDS Montréal
 *Cognitive Development Society Biennial Meeting | April 2026*
 
-::: {layout="[[1], [1, 1]]"}
-![Presenting my poster on monolingual children's reasoning.](images/cds_poster.jpg)
+**Poster:** *Monolingual children's status-based evaluations of bilingual speakers* (with my advisor Selin Gülgöz).
 
-![Pre-conference mirror selfie check.](images/cds_mirror.jpg)
 
-![Exploring the local Montréal culinary scene.](images/montreal_restaurant.jpg)
+::: {.photo-grid layout-ncol=2}
+![Presenting my poster on monolingual children's status reasoning.](images/cds_poster.jpg){group="cds"}
+
+![Live from the conference convention at Hotel Bonaventure.](images/cds_mirror.jpg){group="cds"}
+
+![Exploring the local Montréal culinary scene.](images/montreal_restaurant.jpg){group="cds"}
+
+![Montréal bound!](images/montreal_4.jpg){group="cds"}
+:::
+
+## Beyond the Lab: ¡Hablemos!
+*EmbraceRace | 2025–2026*
+
+The bilingualism guide I wrote for families raising children between Spanish and English, available in English and Spanish. More on the [Impact](impact.qmd) page.
+
+::: {.photo-grid .photo-single}
+![¡Hablemos! A Bilingualism Guide for Families.](images/hablemos_cover.jpg){group="hablemos"}
 :::
 
 ## Behind the Scenes
 
-::: {layout-ncol=2}
-![Where the writing actually happens: my grad student office.](images/grad_office.jpg)
+::: {.photo-grid layout-ncol=2}
+![Rare office selfie.](images/office_selfie.jpg){group="bts"}
 
-![A stunning purple and orange sunset over the Fordham campus.](images/fordham_sunset.jpg)
+![WOOSAH: end-of-semester get-together with these lovely ladies.](images/woosah.jpg){group="bts"}
+
+![Photo I totk of Volcán Arenal, Fortuna, Costa Rica. January 2026](images/arenal_volcano.jpg){group="bts"}
+
+![Volcán Arenal: now living on my desk.](images/arenal_snowglobe.jpg){group="bts"}
+
+![My grad student office.](images/grad_office.jpg){group="bts"}
+
+![A stunning purple and orange sunset over the Fordham campus.](images/fordham_sunset.jpg){group="bts"}
 :::

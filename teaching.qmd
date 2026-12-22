@@ -3,7 +3,7 @@ title: "Teaching"
 toc: true
 ---
 
-::: {.callout-note appearance="simple" icon="false"}
+::: {.callout-note .teaching-callout appearance="simple" icon="false"}
 ## Teaching Philosophy
 My teaching philosophy centers on making complex psychological and statistical concepts accessible, interactive, and directly applicable to real-world scenarios. I currently serve as the Instructor of Record for Foundations of Psychology, and have extensive experience guiding students through applied data analysis.
 :::

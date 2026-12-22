@@ -152,3 +152,38 @@ section {
 .nav-footer a:hover {
   color: $secondary !important; 
 }
+
+/* Gallery: smaller, square photo collages */
+.photo-grid {
+  max-width: 620px;
+  margin: 0 auto 2rem auto;
+}
+.photo-grid img,
+.photo-grid .quarto-figure img {
+  width: 100% !important;
+  height: auto !important;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.photo-grid figcaption {
+  font-size: 0.85em;
+}
+.photo-single {
+  max-width: 300px;
+}
+.photo-single img,
+.photo-single .quarto-figure img {
+  aspect-ratio: auto;
+}
+
+/* Teaching philosophy callout */
+.callout.teaching-callout {
+  border-left: 5px solid #008080 !important;
+  background-color: rgba(0, 128, 128, 0.08) !important;
+  border-radius: 8px;
+}
+.callout.teaching-callout h2 {
+  color: #008080;
+  margin-top: 0;
+}
